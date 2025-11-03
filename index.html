@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+</head>
+
+<body>
+    <div id="app">
+        <div id="name-container" class="name-container view-container active">
+            <h2>Name container</h2>
+            <form id="name-form">
+                <input type="text" placeholder="Enter your name" id="name-input" />
+                <button type="submit" id="ok-Button">OK</button>
+            </form>
+        </div>
+        <div id="theme-container" class="theme-container view-container">
+            <h2>Theme container</h2>
+            <h3 id="name-display">Welcome name</h3>
+            <div class="theme-pick-container">
+                <button id="theme-music-button" class="theme-button">Music</button>
+                <button id="theme-movies-button" class="theme-button">Movies/TV-shows</button>
+                <button id="theme-geography-button" class="theme-button">Geography</button>
+                <button id="theme-christmas-button" class="theme-button">Christmas</button>
+            </div>
+        </div>
+        <div id="quiz-container" class="quiz-container view-container">
+            <h2>Theme container</h2>
+        </div>
+        <div id="results-container" class="results-container view-container">
+            <h2>Results container</h2>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+{
+  "themes": {
+    "music": [
+      {
+        "id": 1,
+        "image-src": "",
+        "question": "How many symphonies have Beethoven written?",
+        "options": ["7", "9", "11", "13"],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "image-src": "",
+        "question": "How many songs have Deserved written?",
+        "options": ["12", "40", "0", "20"],
+        "answer": 3
+      }
+    ],
+    "movies": [
+      {
+        "id": 1,
+        "image-src": "",
+        "question": "In The Matrix (1999), what color pill does Neo take?",
+        "options": ["Blue", "Green", "Red", "Yellow"],
+        "answer": 2
+      },
+      {
+        "id": 2,
+        "image-src": "",
+        "question": "Who directed Jurassic Park (1993)?",
+        "options": [
+          "Steven Spielberg",
+          "James Cameron",
+          "George Lucas",
+          "Ridley Scott"
+        ],
+        "answer": 0
+      }
+    ],
+    "geography": [
+      {
+        "id": 1,
+        "image-src": "",
+        "question": "What is the capital city of Canada?",
+        "options": ["Toronto", "Ottawa", "Vancouver", "Montreal"],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "image-src": "",
+        "question": "Which river flows through the city of Paris?",
+        "options": ["Seine", "Rhine", "Thames", "Danube"],
+        "answer": 0
+      }
+    ],
+    "christmas": [
+      {
+        "id": 1,
+        "image-src": "",
+        "question": "In the song “Jingle Bells”, what kind of sleigh is mentioned?",
+        "options": [
+          "One-horse open sleigh",
+          "Two-horse covered sleigh",
+          "Santa's magical sleigh",
+          "Silver sleigh"
+        ],
+        "answer": 0
+      },
+      {
+        "id": 2,
+        "image-src": "",
+        "question": "What is the name of the main character in Home Alone?",
+        "options": ["Billy", "Charlie", "Kevin", "Tommy"],
+        "answer": 2
+      }
+    ]
+  }
+}
